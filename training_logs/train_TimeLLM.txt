@@ -1,0 +1,141 @@
+[Best Result] Date=2026-06-19 16:47:58, Model=TimeLLM, Epoch=31, MAE=1.4712, RMSE=2.1119
+
+============================================================
+Wind Speed Prediction Training
+Training Date: 2026-06-19 16:47:58
+Model: TimeLLM
+World size: 2, Local rank: 0
+============================================================
+Random seed fixed to 42
+
+Loading data...
+Batch semantics: base=32, effective=32, mode=ddp
+  Loading cached data: /home/amax/HDD1/gl_user/GL/paper3/utils/../data/processed_S64_L96_P24_C15_T3_ts6_tt24.npz
+Train: 4405 samples, Test: 224 samples
+  WindDataset: returning 10 features: [np.str_('Wspd'), np.str_('Wdir'), np.str_('Etmp'), np.str_('Itmp'), np.str_('Ndir'), np.str_('Pab1'), np.str_('Pab2'), np.str_('Pab3'), np.str_('Prtv'), np.str_('Patv')]
+Train batches: 68, Test batches: 7
+
+Creating model: TimeLLM
+[TimeLLM-GPT2] Total: 132,284,648, Trainable: 50,372,072 (38.08%)
+Parameters: 132,284,648 (trainable: 50,372,072)
+Using DDP on 2 GPUs
+[rank0] Model feature_names: ['Wspd', 'Patv', 'Pab1']
+[rank0] Loss function: mse
+[rank0] Scheduler: cosine
+AMP mixed precision: ENABLED
+Train mode: stationwise split-S
+Accumulation: batch=1, station=8
+Start training: TimeLLM
+Device: cuda:0, Epochs: 200, Early stop patience: 15
+LR: 0.0001, Weight decay: 1e-05
+DDP: ENABLED
+============================================================
+
+[rank0] Epoch 1/200: Test loss equal--->normal, LR=1.0e-04
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/TimeLLM_best.pth
+[rank0]   -> New best! MAE=1.7725, RMSE=2.4080
+[rank0] Epoch 2/200: Test loss equal--->normal, LR=1.0e-04
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/TimeLLM_best.pth
+[rank0]   -> New best! MAE=1.5456, RMSE=2.2233
+[rank0] Epoch 3/200: Test loss equal--->normal, LR=1.0e-04
+[rank0]   -> No improvement, patience: 1/15
+[rank0] Epoch 4/200: Test loss equal--->normal, LR=9.9e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/TimeLLM_best.pth
+[rank0]   -> New best! MAE=1.5476, RMSE=2.1925
+[rank0] Epoch 5/200: Test loss equal--->normal, LR=9.9e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/TimeLLM_best.pth
+[rank0]   -> New best! MAE=1.5243, RMSE=2.1623
+[rank0] Epoch 6/200: Test loss equal--->normal, LR=9.8e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/TimeLLM_best.pth
+[rank0]   -> New best! MAE=1.5142, RMSE=2.1518
+[rank0] Epoch 7/200: Test loss equal--->normal, LR=9.8e-05
+[rank0]   -> No improvement, patience: 1/15
+[rank0] Epoch 8/200: Test loss equal--->normal, LR=9.7e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/TimeLLM_best.pth
+[rank0]   -> New best! MAE=1.5078, RMSE=2.1559
+[rank0] Epoch 9/200: Test loss equal--->normal, LR=9.6e-05
+[rank0]   -> No improvement, patience: 1/15
+[rank0] Epoch 10/200: Test loss equal--->normal, LR=9.5e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/TimeLLM_best.pth
+[rank0]   -> New best! MAE=1.4918, RMSE=2.1446
+[rank0] Epoch 11/200: Test loss equal--->normal, LR=9.4e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/TimeLLM_best.pth
+[rank0]   -> New best! MAE=1.4963, RMSE=2.1368
+[rank0] Epoch 12/200: Test loss equal--->normal, LR=9.3e-05
+[rank0]   -> No improvement, patience: 1/15
+[rank0] Epoch 13/200: Test loss equal--->normal, LR=9.2e-05
+[rank0]   -> No improvement, patience: 2/15
+[rank0] Epoch 14/200: Test loss equal--->normal, LR=9.1e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/TimeLLM_best.pth
+[rank0]   -> New best! MAE=1.4729, RMSE=2.1494
+[rank0] Epoch 15/200: Test loss equal--->normal, LR=8.9e-05
+[rank0]   -> No improvement, patience: 1/15
+[rank0] Epoch 16/200: Test loss equal--->normal, LR=8.8e-05
+[rank0]   -> No improvement, patience: 2/15
+[rank0] Epoch 17/200: Test loss equal--->normal, LR=8.6e-05
+[rank0]   -> No improvement, patience: 3/15
+[rank0] Epoch 18/200: Test loss equal--->normal, LR=8.5e-05
+[rank0]   -> No improvement, patience: 4/15
+[rank0] Epoch 19/200: Test loss equal--->normal, LR=8.3e-05
+[rank0]   -> No improvement, patience: 5/15
+[rank0] Epoch 20/200: Test loss equal--->normal, LR=8.1e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/TimeLLM_best.pth
+[rank0]   -> New best! MAE=1.4763, RMSE=2.1169
+[rank0] Epoch 21/200: Test loss equal--->normal, LR=8.0e-05
+[rank0]   -> No improvement, patience: 1/15
+[rank0] Epoch 22/200: Test loss equal--->normal, LR=7.8e-05
+[rank0]   -> No improvement, patience: 2/15
+[rank0] Epoch 23/200: Test loss equal--->normal, LR=7.6e-05
+[rank0]   -> No improvement, patience: 3/15
+[rank0] Epoch 24/200: Test loss equal--->normal, LR=7.4e-05
+[rank0]   -> No improvement, patience: 4/15
+[rank0] Epoch 25/200: Test loss equal--->normal, LR=7.2e-05
+[rank0]   -> No improvement, patience: 5/15
+[rank0] Epoch 26/200: Test loss equal--->normal, LR=7.0e-05
+[rank0]   -> No improvement, patience: 6/15
+[rank0] Epoch 27/200: Test loss equal--->normal, LR=6.8e-05
+[rank0]   -> No improvement, patience: 7/15
+[rank0] Epoch 28/200: Test loss equal--->normal, LR=6.6e-05
+[rank0]   -> No improvement, patience: 8/15
+[rank0] Epoch 29/200: Test loss equal--->normal, LR=6.4e-05
+[rank0]   -> No improvement, patience: 9/15
+[rank0] Epoch 30/200: Test loss equal--->normal, LR=6.2e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/TimeLLM_best.pth
+[rank0]   -> New best! MAE=1.4709, RMSE=2.1131
+[rank0] Epoch 31/200: Test loss equal--->normal, LR=5.9e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/TimeLLM_best.pth
+[rank0]   -> New best! MAE=1.4712, RMSE=2.1119
+[rank0] Epoch 32/200: Test loss equal--->normal, LR=5.7e-05
+[rank0]   -> No improvement, patience: 1/15
+[rank0] Epoch 33/200: Test loss equal--->normal, LR=5.5e-05
+[rank0]   -> No improvement, patience: 2/15
+[rank0] Epoch 34/200: Test loss equal--->normal, LR=5.3e-05
+[rank0]   -> No improvement, patience: 3/15
+[rank0] Epoch 35/200: Test loss equal--->normal, LR=5.1e-05
+[rank0]   -> No improvement, patience: 4/15
+[rank0] Epoch 36/200: Test loss equal--->normal, LR=4.8e-05
+[rank0]   -> No improvement, patience: 5/15
+[rank0] Epoch 37/200: Test loss equal--->normal, LR=4.6e-05
+[rank0]   -> No improvement, patience: 6/15
+[rank0] Epoch 38/200: Test loss equal--->normal, LR=4.4e-05
+[rank0]   -> No improvement, patience: 7/15
+[rank0] Epoch 39/200: Test loss equal--->normal, LR=4.2e-05
+[rank0]   -> No improvement, patience: 8/15
+[rank0] Epoch 40/200: Test loss equal--->normal, LR=3.9e-05
+[rank0]   -> No improvement, patience: 9/15
+[rank0] Epoch 41/200: Test loss equal--->normal, LR=3.7e-05
+[rank0]   -> No improvement, patience: 10/15
+[rank0] Epoch 42/200: Test loss equal--->normal, LR=3.5e-05
+[rank0]   -> No improvement, patience: 11/15
+[rank0] Epoch 43/200: Test loss equal--->normal, LR=3.3e-05
+[rank0]   -> No improvement, patience: 12/15
+[rank0] Epoch 44/200: Test loss equal--->normal, LR=3.1e-05
+[rank0]   -> No improvement, patience: 13/15
+[rank0] Epoch 45/200: Test loss equal--->normal, LR=2.9e-05
+[rank0]   -> No improvement, patience: 14/15
+[rank0] Epoch 46/200: Test loss equal--->normal, LR=2.7e-05
+[rank0]   -> No improvement, patience: 15/15
+[rank0] 
+Early stopping at epoch 46
+
+Training completed! Best MAE=1.4712, RMSE=2.1119

@@ -1,0 +1,17 @@
+*.bin
+*.safetensors
+*.h5
+*.ot
+*.tflite
+*.pyc
+*.npz
+*.onnx
+*.png
+.claude/
+.vscode/
+command.txt
+git_guide.md
+实验结果.json
+pretrained/gpt2
+checkpoints/*
+!checkpoints/GraphTimeLLMv3_best.pth

@@ -1,0 +1,80 @@
+[Best Result] Date=2026-06-18 22:15:41, Model=GraphTimeLLMv1, Epoch=4, MAE=1.4511, RMSE=2.1157
+
+============================================================
+GraphTimeLLMv1 Joint Training
+Training Date: 2026-06-18 22:15:41
+Model: GraphTimeLLMv1
+World size: 2, Local rank: 0
+Station count source: DATA_CONFIG['num_stations'] = 64
+============================================================
+Random seed fixed to 42
+
+Loading data...
+Batch semantics: base=32, effective=32, mode=ddp
+  Loading cached data: /home/amax/HDD1/gl_user/GL/paper3/utils/../data/processed_S64_L96_P24_C15_T3_ts6_tt24.npz
+Train: 4405 samples, Test: 224 samples
+  WindDataset: returning 10 features: [np.str_('Wspd'), np.str_('Wdir'), np.str_('Etmp'), np.str_('Itmp'), np.str_('Ndir'), np.str_('Pab1'), np.str_('Pab2'), np.str_('Pab3'), np.str_('Prtv'), np.str_('Patv')]
+Train batches: 68, Test batches: 7
+
+Creating model: GraphTimeLLMv1
+[GraphTimeLLMv1] Total: 60,770,847, Trainable: 121,887 (0.20%)
+Parameters: 60,770,847 (trainable: 121,887)
+Using DDP on 2 GPUs
+Model feature_names: ['Wspd', 'Patv', 'Pab1']
+Loss function: mse
+Scheduler: cosine
+AMP mixed precision: ENABLED
+Joint train mode: GraphTimeLLMv1
+Batch accumulation: 1
+Start training: GraphTimeLLMv1
+Device: cuda:0, Epochs: 200, Early stop patience: 15
+LR: 0.0001, Weight decay: 1e-05
+DDP: ENABLED
+============================================================
+
+[rank0] Epoch 1/200: Test loss equal--->normal, LR=1.0e-04
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/GraphTimeLLMv1_best.pth
+  -> New best! MAE=1.8515, RMSE=2.5521
+[rank0] Epoch 2/200: Test loss equal--->normal, LR=1.0e-04
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/GraphTimeLLMv1_best.pth
+  -> New best! MAE=1.5118, RMSE=2.1600
+[rank0] Epoch 3/200: Test loss equal--->normal, LR=1.0e-04
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/GraphTimeLLMv1_best.pth
+  -> New best! MAE=1.4698, RMSE=2.1127
+[rank0] Epoch 4/200: Test loss equal--->normal, LR=1.0e-04
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/GraphTimeLLMv1_best.pth
+  -> New best! MAE=1.4511, RMSE=2.1157
+[rank0] Epoch 5/200: Test loss equal--->normal, LR=9.9e-05
+  -> No improvement, patience: 1/15
+[rank0] Epoch 6/200: Test loss equal--->normal, LR=9.9e-05
+  -> No improvement, patience: 2/15
+[rank0] Epoch 7/200: Test loss equal--->normal, LR=9.8e-05
+  -> No improvement, patience: 3/15
+[rank0] Epoch 8/200: Test loss equal--->normal, LR=9.8e-05
+  -> No improvement, patience: 4/15
+[rank0] Epoch 9/200: Test loss equal--->normal, LR=9.7e-05
+  -> No improvement, patience: 5/15
+[rank0] Epoch 10/200: Test loss equal--->normal, LR=9.6e-05
+  -> No improvement, patience: 6/15
+[rank0] Epoch 11/200: Test loss equal--->normal, LR=9.5e-05
+  -> No improvement, patience: 7/15
+[rank0] Epoch 12/200: Test loss equal--->normal, LR=9.4e-05
+  -> No improvement, patience: 8/15
+[rank0] Epoch 13/200: Test loss equal--->normal, LR=9.3e-05
+  -> No improvement, patience: 9/15
+[rank0] Epoch 14/200: Test loss equal--->normal, LR=9.2e-05
+  -> No improvement, patience: 10/15
+[rank0] Epoch 15/200: Test loss equal--->normal, LR=9.1e-05
+  -> No improvement, patience: 11/15
+[rank0] Epoch 16/200: Test loss equal--->normal, LR=8.9e-05
+  -> No improvement, patience: 12/15
+[rank0] Epoch 17/200: Test loss equal--->normal, LR=8.8e-05
+  -> No improvement, patience: 13/15
+[rank0] Epoch 18/200: Test loss equal--->normal, LR=8.6e-05
+  -> No improvement, patience: 14/15
+[rank0] Epoch 19/200: Test loss equal--->normal, LR=8.5e-05
+  -> No improvement, patience: 15/15
+
+Early stopping at epoch 19
+
+Training completed! Best MAE=1.4511, RMSE=2.1157

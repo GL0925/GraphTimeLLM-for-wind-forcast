@@ -1,0 +1,449 @@
+[Best Result] Date=2026-06-19 16:22:56, Model=DLinear, Epoch=138, MAE=1.4391, RMSE=2.0918
+
+============================================================
+Wind Speed Prediction Training
+Training Date: 2026-06-19 16:22:56
+Model: DLinear
+World size: 2, Local rank: 0
+============================================================
+Random seed fixed to 42
+
+Loading data...
+Batch semantics: base=32, effective=32, mode=ddp
+  Loading cached data: /home/amax/HDD1/gl_user/GL/paper3/utils/../data/processed_S64_L96_P24_C15_T3_ts6_tt24.npz
+Train: 4405 samples, Test: 224 samples
+  WindDataset: returning 10 features: [np.str_('Wspd'), np.str_('Wdir'), np.str_('Etmp'), np.str_('Itmp'), np.str_('Ndir'), np.str_('Pab1'), np.str_('Pab2'), np.str_('Pab3'), np.str_('Prtv'), np.str_('Patv')]
+Train batches: 68, Test batches: 7
+
+Creating model: DLinear
+Parameters: 4,656 (trainable: 4,656)
+Using DDP on 2 GPUs
+[rank0] Model feature_names: ['Wspd', 'Patv', 'Pab1']
+[rank0] Loss function: mse
+[rank0] Scheduler: cosine
+AMP mixed precision: ENABLED
+Train mode: stationwise split-S
+Accumulation: batch=1, station=8
+Start training: DLinear
+Device: cuda:0, Epochs: 200, Early stop patience: 15
+LR: 0.0001, Weight decay: 1e-05
+DDP: ENABLED
+============================================================
+
+[rank0] Epoch 1/200: Test loss equal--->normal, LR=1.0e-04
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=2.0337, RMSE=2.7077
+[rank0] Epoch 2/200: Test loss equal--->normal, LR=1.0e-04
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.9110, RMSE=2.5810
+[rank0] Epoch 3/200: Test loss equal--->normal, LR=1.0e-04
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.8223, RMSE=2.4751
+[rank0] Epoch 4/200: Test loss equal--->normal, LR=9.9e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.7533, RMSE=2.4051
+[rank0] Epoch 5/200: Test loss equal--->normal, LR=9.9e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.7063, RMSE=2.3543
+[rank0] Epoch 6/200: Test loss equal--->normal, LR=9.8e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.6695, RMSE=2.3129
+[rank0] Epoch 7/200: Test loss equal--->normal, LR=9.8e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.6385, RMSE=2.2876
+[rank0] Epoch 8/200: Test loss equal--->normal, LR=9.7e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.6171, RMSE=2.2593
+[rank0] Epoch 9/200: Test loss equal--->normal, LR=9.6e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.5993, RMSE=2.2401
+[rank0] Epoch 10/200: Test loss equal--->normal, LR=9.5e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.5801, RMSE=2.2290
+[rank0] Epoch 11/200: Test loss equal--->normal, LR=9.4e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.5660, RMSE=2.2127
+[rank0] Epoch 12/200: Test loss equal--->normal, LR=9.3e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.5606, RMSE=2.1981
+[rank0] Epoch 13/200: Test loss equal--->normal, LR=9.2e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.5396, RMSE=2.1927
+[rank0] Epoch 14/200: Test loss equal--->normal, LR=9.1e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.5316, RMSE=2.1828
+[rank0] Epoch 15/200: Test loss equal--->normal, LR=8.9e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.5279, RMSE=2.1722
+[rank0] Epoch 16/200: Test loss equal--->normal, LR=8.8e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.5178, RMSE=2.1648
+[rank0] Epoch 17/200: Test loss equal--->normal, LR=8.6e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.5108, RMSE=2.1606
+[rank0] Epoch 18/200: Test loss equal--->normal, LR=8.5e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.5052, RMSE=2.1548
+[rank0] Epoch 19/200: Test loss equal--->normal, LR=8.3e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4966, RMSE=2.1566
+[rank0] Epoch 20/200: Test loss equal--->normal, LR=8.1e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4947, RMSE=2.1462
+[rank0] Epoch 21/200: Test loss equal--->normal, LR=8.0e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4888, RMSE=2.1432
+[rank0] Epoch 22/200: Test loss equal--->normal, LR=7.8e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4886, RMSE=2.1391
+[rank0] Epoch 23/200: Test loss equal--->normal, LR=7.6e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4827, RMSE=2.1393
+[rank0] Epoch 24/200: Test loss equal--->normal, LR=7.4e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4790, RMSE=2.1359
+[rank0] Epoch 25/200: Test loss equal--->normal, LR=7.2e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4804, RMSE=2.1330
+[rank0] Epoch 26/200: Test loss equal--->normal, LR=7.0e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4761, RMSE=2.1320
+[rank0] Epoch 27/200: Test loss equal--->normal, LR=6.8e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4720, RMSE=2.1286
+[rank0] Epoch 28/200: Test loss equal--->normal, LR=6.6e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4716, RMSE=2.1270
+[rank0] Epoch 29/200: Test loss equal--->normal, LR=6.4e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4683, RMSE=2.1262
+[rank0] Epoch 30/200: Test loss equal--->normal, LR=6.2e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4652, RMSE=2.1262
+[rank0] Epoch 31/200: Test loss equal--->normal, LR=5.9e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4655, RMSE=2.1227
+[rank0] Epoch 32/200: Test loss equal--->normal, LR=5.7e-05
+[rank0]   -> No improvement, patience: 1/15
+[rank0] Epoch 33/200: Test loss equal--->normal, LR=5.5e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4602, RMSE=2.1226
+[rank0] Epoch 34/200: Test loss equal--->normal, LR=5.3e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4613, RMSE=2.1193
+[rank0] Epoch 35/200: Test loss equal--->normal, LR=5.1e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4608, RMSE=2.1171
+[rank0] Epoch 36/200: Test loss equal--->normal, LR=4.8e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4570, RMSE=2.1187
+[rank0] Epoch 37/200: Test loss equal--->normal, LR=4.6e-05
+[rank0]   -> No improvement, patience: 1/15
+[rank0] Epoch 38/200: Test loss equal--->normal, LR=4.4e-05
+[rank0]   -> No improvement, patience: 2/15
+[rank0] Epoch 39/200: Test loss equal--->normal, LR=4.2e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4554, RMSE=2.1174
+[rank0] Epoch 40/200: Test loss equal--->normal, LR=3.9e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4566, RMSE=2.1144
+[rank0] Epoch 41/200: Test loss equal--->normal, LR=3.7e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4561, RMSE=2.1144
+[rank0] Epoch 42/200: Test loss equal--->normal, LR=3.5e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4562, RMSE=2.1138
+[rank0] Epoch 43/200: Test loss equal--->normal, LR=3.3e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4526, RMSE=2.1145
+[rank0] Epoch 44/200: Test loss equal--->normal, LR=3.1e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4524, RMSE=2.1137
+[rank0] Epoch 45/200: Test loss equal--->normal, LR=2.9e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4543, RMSE=2.1117
+[rank0] Epoch 46/200: Test loss equal--->normal, LR=2.7e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4535, RMSE=2.1120
+[rank0] Epoch 47/200: Test loss equal--->normal, LR=2.5e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4533, RMSE=2.1121
+[rank0] Epoch 48/200: Test loss equal--->normal, LR=2.3e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4519, RMSE=2.1129
+[rank0] Epoch 49/200: Test loss equal--->normal, LR=2.1e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4541, RMSE=2.1105
+[rank0] Epoch 50/200: Test loss equal--->normal, LR=2.0e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4517, RMSE=2.1115
+[rank0] Epoch 51/200: Test loss equal--->normal, LR=1.8e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4519, RMSE=2.1106
+[rank0] Epoch 52/200: Test loss equal--->normal, LR=1.6e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4513, RMSE=2.1108
+[rank0] Epoch 53/200: Test loss equal--->normal, LR=1.5e-05
+[rank0]   -> No improvement, patience: 1/15
+[rank0] Epoch 54/200: Test loss equal--->normal, LR=1.3e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4512, RMSE=2.1107
+[rank0] Epoch 55/200: Test loss equal--->normal, LR=1.2e-05
+[rank0]   -> No improvement, patience: 1/15
+[rank0] Epoch 56/200: Test loss equal--->normal, LR=1.0e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4509, RMSE=2.1102
+[rank0] Epoch 57/200: Test loss equal--->normal, LR=9.2e-06
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4507, RMSE=2.1102
+[rank0] Epoch 58/200: Test loss equal--->normal, LR=8.0e-06
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4511, RMSE=2.1092
+[rank0] Epoch 59/200: Test loss equal--->normal, LR=6.9e-06
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4504, RMSE=2.1096
+[rank0] Epoch 60/200: Test loss equal--->normal, LR=5.9e-06
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4501, RMSE=2.1095
+[rank0] Epoch 61/200: Test loss equal--->normal, LR=5.0e-06
+[rank0]   -> No improvement, patience: 1/15
+[rank0] Epoch 62/200: Test loss equal--->normal, LR=4.2e-06
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4499, RMSE=2.1097
+[rank0] Epoch 63/200: Test loss equal--->normal, LR=3.4e-06
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4500, RMSE=2.1093
+[rank0] Epoch 64/200: Test loss equal--->normal, LR=2.8e-06
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4499, RMSE=2.1093
+[rank0] Epoch 65/200: Test loss equal--->normal, LR=2.2e-06
+[rank0]   -> No improvement, patience: 1/15
+[rank0] Epoch 66/200: Test loss equal--->normal, LR=1.8e-06
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4500, RMSE=2.1091
+[rank0] Epoch 67/200: Test loss equal--->normal, LR=1.4e-06
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4500, RMSE=2.1090
+[rank0] Epoch 68/200: Test loss equal--->normal, LR=1.2e-06
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4500, RMSE=2.1091
+[rank0] Epoch 69/200: Test loss equal--->normal, LR=1.0e-06
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4500, RMSE=2.1090
+[rank0] Epoch 70/200: Test loss equal--->normal, LR=1.0e-06
+[rank0]   -> No improvement, patience: 1/15
+[rank0] Epoch 71/200: Test loss equal--->normal, LR=1.0e-06
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4500, RMSE=2.1090
+[rank0] Epoch 72/200: Test loss equal--->normal, LR=1.2e-06
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4499, RMSE=2.1089
+[rank0] Epoch 73/200: Test loss equal--->normal, LR=1.4e-06
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4500, RMSE=2.1089
+[rank0] Epoch 74/200: Test loss equal--->normal, LR=1.8e-06
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4500, RMSE=2.1088
+[rank0] Epoch 75/200: Test loss equal--->normal, LR=2.2e-06
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4500, RMSE=2.1088
+[rank0] Epoch 76/200: Test loss equal--->normal, LR=2.8e-06
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4499, RMSE=2.1088
+[rank0] Epoch 77/200: Test loss equal--->normal, LR=3.4e-06
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4499, RMSE=2.1087
+[rank0] Epoch 78/200: Test loss equal--->normal, LR=4.2e-06
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4496, RMSE=2.1088
+[rank0] Epoch 79/200: Test loss equal--->normal, LR=5.0e-06
+[rank0]   -> No improvement, patience: 1/15
+[rank0] Epoch 80/200: Test loss equal--->normal, LR=5.9e-06
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4491, RMSE=2.1089
+[rank0] Epoch 81/200: Test loss equal--->normal, LR=6.9e-06
+[rank0]   -> No improvement, patience: 1/15
+[rank0] Epoch 82/200: Test loss equal--->normal, LR=8.0e-06
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4492, RMSE=2.1086
+[rank0] Epoch 83/200: Test loss equal--->normal, LR=9.2e-06
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4487, RMSE=2.1088
+[rank0] Epoch 84/200: Test loss equal--->normal, LR=1.0e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4486, RMSE=2.1083
+[rank0] Epoch 85/200: Test loss equal--->normal, LR=1.2e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4485, RMSE=2.1081
+[rank0] Epoch 86/200: Test loss equal--->normal, LR=1.3e-05
+[rank0]   -> No improvement, patience: 1/15
+[rank0] Epoch 87/200: Test loss equal--->normal, LR=1.5e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4479, RMSE=2.1082
+[rank0] Epoch 88/200: Test loss equal--->normal, LR=1.6e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4481, RMSE=2.1078
+[rank0] Epoch 89/200: Test loss equal--->normal, LR=1.8e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4479, RMSE=2.1078
+[rank0] Epoch 90/200: Test loss equal--->normal, LR=2.0e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4471, RMSE=2.1082
+[rank0] Epoch 91/200: Test loss equal--->normal, LR=2.1e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4480, RMSE=2.1063
+[rank0] Epoch 92/200: Test loss equal--->normal, LR=2.3e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4469, RMSE=2.1069
+[rank0] Epoch 93/200: Test loss equal--->normal, LR=2.5e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4474, RMSE=2.1060
+[rank0] Epoch 94/200: Test loss equal--->normal, LR=2.7e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4456, RMSE=2.1075
+[rank0] Epoch 95/200: Test loss equal--->normal, LR=2.9e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4473, RMSE=2.1048
+[rank0] Epoch 96/200: Test loss equal--->normal, LR=3.1e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4458, RMSE=2.1063
+[rank0] Epoch 97/200: Test loss equal--->normal, LR=3.3e-05
+[rank0]   -> No improvement, patience: 1/15
+[rank0] Epoch 98/200: Test loss equal--->normal, LR=3.5e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4448, RMSE=2.1072
+[rank0] Epoch 99/200: Test loss equal--->normal, LR=3.7e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4464, RMSE=2.1040
+[rank0] Epoch 100/200: Test loss equal--->normal, LR=3.9e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4453, RMSE=2.1044
+[rank0] Epoch 101/200: Test loss equal--->normal, LR=4.2e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4451, RMSE=2.1044
+[rank0] Epoch 102/200: Test loss equal--->normal, LR=4.4e-05
+[rank0]   -> No improvement, patience: 1/15
+[rank0] Epoch 103/200: Test loss equal--->normal, LR=4.6e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4449, RMSE=2.1033
+[rank0] Epoch 104/200: Test loss equal--->normal, LR=4.8e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4437, RMSE=2.1030
+[rank0] Epoch 105/200: Test loss equal--->normal, LR=5.1e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4433, RMSE=2.1032
+[rank0] Epoch 106/200: Test loss equal--->normal, LR=5.3e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4433, RMSE=2.1018
+[rank0] Epoch 107/200: Test loss equal--->normal, LR=5.5e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4423, RMSE=2.1018
+[rank0] Epoch 108/200: Test loss equal--->normal, LR=5.7e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4437, RMSE=2.1001
+[rank0] Epoch 109/200: Test loss equal--->normal, LR=5.9e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4406, RMSE=2.1021
+[rank0] Epoch 110/200: Test loss equal--->normal, LR=6.2e-05
+[rank0]   -> No improvement, patience: 1/15
+[rank0] Epoch 111/200: Test loss equal--->normal, LR=6.4e-05
+[rank0]   -> No improvement, patience: 2/15
+[rank0] Epoch 112/200: Test loss equal--->normal, LR=6.6e-05
+[rank0]   -> No improvement, patience: 3/15
+[rank0] Epoch 113/200: Test loss equal--->normal, LR=6.8e-05
+[rank0]   -> No improvement, patience: 4/15
+[rank0] Epoch 114/200: Test loss equal--->normal, LR=7.0e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4418, RMSE=2.1003
+[rank0] Epoch 115/200: Test loss equal--->normal, LR=7.2e-05
+[rank0]   -> No improvement, patience: 1/15
+[rank0] Epoch 116/200: Test loss equal--->normal, LR=7.4e-05
+[rank0]   -> No improvement, patience: 2/15
+[rank0] Epoch 117/200: Test loss equal--->normal, LR=7.6e-05
+[rank0]   -> No improvement, patience: 3/15
+[rank0] Epoch 118/200: Test loss equal--->normal, LR=7.8e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4382, RMSE=2.1033
+[rank0] Epoch 119/200: Test loss equal--->normal, LR=8.0e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4446, RMSE=2.0958
+[rank0] Epoch 120/200: Test loss equal--->normal, LR=8.1e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4394, RMSE=2.0984
+[rank0] Epoch 121/200: Test loss equal--->normal, LR=8.3e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4425, RMSE=2.0945
+[rank0] Epoch 122/200: Test loss equal--->normal, LR=8.5e-05
+[rank0]   -> No improvement, patience: 1/15
+[rank0] Epoch 123/200: Test loss equal--->normal, LR=8.6e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4406, RMSE=2.0959
+[rank0] Epoch 124/200: Test loss equal--->normal, LR=8.8e-05
+[rank0]   -> No improvement, patience: 1/15
+[rank0] Epoch 125/200: Test loss equal--->normal, LR=8.9e-05
+[rank0]   -> No improvement, patience: 2/15
+[rank0] Epoch 126/200: Test loss equal--->normal, LR=9.1e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4413, RMSE=2.0948
+[rank0] Epoch 127/200: Test loss equal--->normal, LR=9.2e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4398, RMSE=2.0947
+[rank0] Epoch 128/200: Test loss equal--->normal, LR=9.3e-05
+[rank0]   -> No improvement, patience: 1/15
+[rank0] Epoch 129/200: Test loss equal--->normal, LR=9.4e-05
+[rank0]   -> No improvement, patience: 2/15
+[rank0] Epoch 130/200: Test loss equal--->normal, LR=9.5e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4367, RMSE=2.0962
+[rank0] Epoch 131/200: Test loss equal--->normal, LR=9.6e-05
+[rank0]   -> No improvement, patience: 1/15
+[rank0] Epoch 132/200: Test loss equal--->normal, LR=9.7e-05
+[rank0]   -> No improvement, patience: 2/15
+[rank0] Epoch 133/200: Test loss equal--->normal, LR=9.8e-05
+[rank0]   -> No improvement, patience: 3/15
+[rank0] Epoch 134/200: Test loss equal--->normal, LR=9.8e-05
+[rank0]   -> No improvement, patience: 4/15
+[rank0] Epoch 135/200: Test loss equal--->normal, LR=9.9e-05
+[rank0]   -> No improvement, patience: 5/15
+[rank0] Epoch 136/200: Test loss equal--->normal, LR=9.9e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4404, RMSE=2.0925
+[rank0] Epoch 137/200: Test loss equal--->normal, LR=1.0e-04
+[rank0]   -> No improvement, patience: 1/15
+[rank0] Epoch 138/200: Test loss equal--->normal, LR=1.0e-04
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/DLinear_best.pth
+[rank0]   -> New best! MAE=1.4391, RMSE=2.0918
+[rank0] Epoch 139/200: Test loss equal--->normal, LR=1.0e-04
+[rank0]   -> No improvement, patience: 1/15
+[rank0] Epoch 140/200: Test loss equal--->normal, LR=1.0e-04
+[rank0]   -> No improvement, patience: 2/15
+[rank0] Epoch 141/200: Test loss equal--->normal, LR=1.0e-04
+[rank0]   -> No improvement, patience: 3/15
+[rank0] Epoch 142/200: Test loss equal--->normal, LR=1.0e-04
+[rank0]   -> No improvement, patience: 4/15
+[rank0] Epoch 143/200: Test loss equal--->normal, LR=1.0e-04
+[rank0]   -> No improvement, patience: 5/15
+[rank0] Epoch 144/200: Test loss equal--->normal, LR=9.9e-05
+[rank0]   -> No improvement, patience: 6/15
+[rank0] Epoch 145/200: Test loss equal--->normal, LR=9.9e-05
+[rank0]   -> No improvement, patience: 7/15
+[rank0] Epoch 146/200: Test loss equal--->normal, LR=9.8e-05
+[rank0]   -> No improvement, patience: 8/15
+[rank0] Epoch 147/200: Test loss equal--->normal, LR=9.8e-05
+[rank0]   -> No improvement, patience: 9/15
+[rank0] Epoch 148/200: Test loss equal--->normal, LR=9.7e-05
+[rank0]   -> No improvement, patience: 10/15
+[rank0] Epoch 149/200: Test loss equal--->normal, LR=9.6e-05
+[rank0]   -> No improvement, patience: 11/15
+[rank0] Epoch 150/200: Test loss equal--->normal, LR=9.5e-05
+[rank0]   -> No improvement, patience: 12/15
+[rank0] Epoch 151/200: Test loss equal--->normal, LR=9.4e-05
+[rank0]   -> No improvement, patience: 13/15
+[rank0] Epoch 152/200: Test loss equal--->normal, LR=9.3e-05
+[rank0]   -> No improvement, patience: 14/15
+[rank0] Epoch 153/200: Test loss equal--->normal, LR=9.2e-05
+[rank0]   -> No improvement, patience: 15/15
+[rank0] 
+Early stopping at epoch 153
+
+Training completed! Best MAE=1.4391, RMSE=2.0918

@@ -1,0 +1,588 @@
+[Best Result] Date=2026-06-19 20:25:01, Model=FlowMixer, Epoch=189, MAE=1.4630, RMSE=2.1360
+
+============================================================
+Wind Speed Prediction Training
+Training Date: 2026-06-19 20:25:01
+Model: FlowMixer
+World size: 2, Local rank: 0
+============================================================
+Random seed fixed to 42
+
+Loading data...
+Batch semantics: base=32, effective=32, mode=ddp
+  Loading cached data: /home/amax/HDD1/gl_user/GL/paper3/utils/../data/processed_S64_L96_P24_C15_T3_ts6_tt24.npz
+Train: 4405 samples, Test: 224 samples
+  WindDataset: returning 10 features: [np.str_('Wspd'), np.str_('Wdir'), np.str_('Etmp'), np.str_('Itmp'), np.str_('Ndir'), np.str_('Pab1'), np.str_('Pab2'), np.str_('Pab3'), np.str_('Prtv'), np.str_('Patv')]
+Train batches: 68, Test batches: 7
+
+Creating model: FlowMixer
+Parameters: 11,535 (trainable: 11,535)
+Using DDP on 2 GPUs
+[rank0] Model feature_names: ['Wspd', 'Patv', 'Pab1']
+[rank0] Loss function: mse
+[rank0] Scheduler: cosine
+AMP mixed precision: ENABLED
+Train mode: stationwise split-S
+Accumulation: batch=1, station=8
+Start training: FlowMixer
+Device: cuda:0, Epochs: 200, Early stop patience: 15
+LR: 0.0001, Weight decay: 1e-05
+DDP: ENABLED
+============================================================
+
+[rank0] Epoch 1/200: Test loss equal--->normal, LR=1.0e-04
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=2.0002, RMSE=2.6620
+[rank0] Epoch 2/200: Test loss equal--->normal, LR=1.0e-04
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.8680, RMSE=2.5192
+[rank0] Epoch 3/200: Test loss equal--->normal, LR=1.0e-04
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.7912, RMSE=2.4402
+[rank0] Epoch 4/200: Test loss equal--->normal, LR=9.9e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.7396, RMSE=2.3902
+[rank0] Epoch 5/200: Test loss equal--->normal, LR=9.9e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.7059, RMSE=2.3587
+[rank0] Epoch 6/200: Test loss equal--->normal, LR=9.8e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.6800, RMSE=2.3362
+[rank0] Epoch 7/200: Test loss equal--->normal, LR=9.8e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.6623, RMSE=2.3200
+[rank0] Epoch 8/200: Test loss equal--->normal, LR=9.7e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.6454, RMSE=2.3065
+[rank0] Epoch 9/200: Test loss equal--->normal, LR=9.6e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.6318, RMSE=2.2948
+[rank0] Epoch 10/200: Test loss equal--->normal, LR=9.5e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.6231, RMSE=2.2873
+[rank0] Epoch 11/200: Test loss equal--->normal, LR=9.4e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.6139, RMSE=2.2798
+[rank0] Epoch 12/200: Test loss equal--->normal, LR=9.3e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.6022, RMSE=2.2711
+[rank0] Epoch 13/200: Test loss equal--->normal, LR=9.2e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5976, RMSE=2.2666
+[rank0] Epoch 14/200: Test loss equal--->normal, LR=9.1e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5899, RMSE=2.2605
+[rank0] Epoch 15/200: Test loss equal--->normal, LR=8.9e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5886, RMSE=2.2580
+[rank0] Epoch 16/200: Test loss equal--->normal, LR=8.8e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5778, RMSE=2.2500
+[rank0] Epoch 17/200: Test loss equal--->normal, LR=8.6e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5765, RMSE=2.2475
+[rank0] Epoch 18/200: Test loss equal--->normal, LR=8.5e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5713, RMSE=2.2430
+[rank0] Epoch 19/200: Test loss equal--->normal, LR=8.3e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5688, RMSE=2.2404
+[rank0] Epoch 20/200: Test loss equal--->normal, LR=8.1e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5633, RMSE=2.2354
+[rank0] Epoch 21/200: Test loss equal--->normal, LR=8.0e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5587, RMSE=2.2319
+[rank0] Epoch 22/200: Test loss equal--->normal, LR=7.8e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5560, RMSE=2.2294
+[rank0] Epoch 23/200: Test loss equal--->normal, LR=7.6e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5539, RMSE=2.2272
+[rank0] Epoch 24/200: Test loss equal--->normal, LR=7.4e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5501, RMSE=2.2235
+[rank0] Epoch 25/200: Test loss equal--->normal, LR=7.2e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5505, RMSE=2.2227
+[rank0] Epoch 26/200: Test loss equal--->normal, LR=7.0e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5474, RMSE=2.2203
+[rank0] Epoch 27/200: Test loss equal--->normal, LR=6.8e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5453, RMSE=2.2177
+[rank0] Epoch 28/200: Test loss equal--->normal, LR=6.6e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5450, RMSE=2.2164
+[rank0] Epoch 29/200: Test loss equal--->normal, LR=6.4e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5406, RMSE=2.2132
+[rank0] Epoch 30/200: Test loss equal--->normal, LR=6.2e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5368, RMSE=2.2105
+[rank0] Epoch 31/200: Test loss equal--->normal, LR=5.9e-05
+[rank0]   -> No improvement, patience: 1/15
+[rank0] Epoch 32/200: Test loss equal--->normal, LR=5.7e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5364, RMSE=2.2087
+[rank0] Epoch 33/200: Test loss equal--->normal, LR=5.5e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5314, RMSE=2.2050
+[rank0] Epoch 34/200: Test loss equal--->normal, LR=5.3e-05
+[rank0]   -> No improvement, patience: 1/15
+[rank0] Epoch 35/200: Test loss equal--->normal, LR=5.1e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5306, RMSE=2.2040
+[rank0] Epoch 36/200: Test loss equal--->normal, LR=4.8e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5292, RMSE=2.2025
+[rank0] Epoch 37/200: Test loss equal--->normal, LR=4.6e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5274, RMSE=2.2006
+[rank0] Epoch 38/200: Test loss equal--->normal, LR=4.4e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5269, RMSE=2.1999
+[rank0] Epoch 39/200: Test loss equal--->normal, LR=4.2e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5263, RMSE=2.1988
+[rank0] Epoch 40/200: Test loss equal--->normal, LR=3.9e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5252, RMSE=2.1981
+[rank0] Epoch 41/200: Test loss equal--->normal, LR=3.7e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5249, RMSE=2.1975
+[rank0] Epoch 42/200: Test loss equal--->normal, LR=3.5e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5236, RMSE=2.1964
+[rank0] Epoch 43/200: Test loss equal--->normal, LR=3.3e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5218, RMSE=2.1952
+[rank0] Epoch 44/200: Test loss equal--->normal, LR=3.1e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5218, RMSE=2.1948
+[rank0] Epoch 45/200: Test loss equal--->normal, LR=2.9e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5219, RMSE=2.1946
+[rank0] Epoch 46/200: Test loss equal--->normal, LR=2.7e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5211, RMSE=2.1939
+[rank0] Epoch 47/200: Test loss equal--->normal, LR=2.5e-05
+[rank0]   -> No improvement, patience: 1/15
+[rank0] Epoch 48/200: Test loss equal--->normal, LR=2.3e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5204, RMSE=2.1931
+[rank0] Epoch 49/200: Test loss equal--->normal, LR=2.1e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5204, RMSE=2.1930
+[rank0] Epoch 50/200: Test loss equal--->normal, LR=2.0e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5189, RMSE=2.1918
+[rank0] Epoch 51/200: Test loss equal--->normal, LR=1.8e-05
+[rank0]   -> No improvement, patience: 1/15
+[rank0] Epoch 52/200: Test loss equal--->normal, LR=1.6e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5189, RMSE=2.1915
+[rank0] Epoch 53/200: Test loss equal--->normal, LR=1.5e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5187, RMSE=2.1913
+[rank0] Epoch 54/200: Test loss equal--->normal, LR=1.3e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5186, RMSE=2.1912
+[rank0] Epoch 55/200: Test loss equal--->normal, LR=1.2e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5182, RMSE=2.1909
+[rank0] Epoch 56/200: Test loss equal--->normal, LR=1.0e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5180, RMSE=2.1906
+[rank0] Epoch 57/200: Test loss equal--->normal, LR=9.2e-06
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5177, RMSE=2.1904
+[rank0] Epoch 58/200: Test loss equal--->normal, LR=8.0e-06
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5175, RMSE=2.1902
+[rank0] Epoch 59/200: Test loss equal--->normal, LR=6.9e-06
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5171, RMSE=2.1899
+[rank0] Epoch 60/200: Test loss equal--->normal, LR=5.9e-06
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5168, RMSE=2.1897
+[rank0] Epoch 61/200: Test loss equal--->normal, LR=5.0e-06
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5167, RMSE=2.1895
+[rank0] Epoch 62/200: Test loss equal--->normal, LR=4.2e-06
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5166, RMSE=2.1894
+[rank0] Epoch 63/200: Test loss equal--->normal, LR=3.4e-06
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5163, RMSE=2.1893
+[rank0] Epoch 64/200: Test loss equal--->normal, LR=2.8e-06
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5163, RMSE=2.1892
+[rank0] Epoch 65/200: Test loss equal--->normal, LR=2.2e-06
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5163, RMSE=2.1892
+[rank0] Epoch 66/200: Test loss equal--->normal, LR=1.8e-06
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5162, RMSE=2.1891
+[rank0] Epoch 67/200: Test loss equal--->normal, LR=1.4e-06
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5161, RMSE=2.1890
+[rank0] Epoch 68/200: Test loss equal--->normal, LR=1.2e-06
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5161, RMSE=2.1890
+[rank0] Epoch 69/200: Test loss equal--->normal, LR=1.0e-06
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5161, RMSE=2.1890
+[rank0] Epoch 70/200: Test loss equal--->normal, LR=1.0e-06
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5160, RMSE=2.1890
+[rank0] Epoch 71/200: Test loss equal--->normal, LR=1.0e-06
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5160, RMSE=2.1889
+[rank0] Epoch 72/200: Test loss equal--->normal, LR=1.2e-06
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5159, RMSE=2.1889
+[rank0] Epoch 73/200: Test loss equal--->normal, LR=1.4e-06
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5159, RMSE=2.1889
+[rank0] Epoch 74/200: Test loss equal--->normal, LR=1.8e-06
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5159, RMSE=2.1889
+[rank0] Epoch 75/200: Test loss equal--->normal, LR=2.2e-06
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5159, RMSE=2.1888
+[rank0] Epoch 76/200: Test loss equal--->normal, LR=2.8e-06
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5158, RMSE=2.1888
+[rank0] Epoch 77/200: Test loss equal--->normal, LR=3.4e-06
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5156, RMSE=2.1886
+[rank0] Epoch 78/200: Test loss equal--->normal, LR=4.2e-06
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5156, RMSE=2.1886
+[rank0] Epoch 79/200: Test loss equal--->normal, LR=5.0e-06
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5155, RMSE=2.1885
+[rank0] Epoch 80/200: Test loss equal--->normal, LR=5.9e-06
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5152, RMSE=2.1883
+[rank0] Epoch 81/200: Test loss equal--->normal, LR=6.9e-06
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5151, RMSE=2.1882
+[rank0] Epoch 82/200: Test loss equal--->normal, LR=8.0e-06
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5149, RMSE=2.1880
+[rank0] Epoch 83/200: Test loss equal--->normal, LR=9.2e-06
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5149, RMSE=2.1880
+[rank0] Epoch 84/200: Test loss equal--->normal, LR=1.0e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5144, RMSE=2.1876
+[rank0] Epoch 85/200: Test loss equal--->normal, LR=1.2e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5139, RMSE=2.1873
+[rank0] Epoch 86/200: Test loss equal--->normal, LR=1.3e-05
+[rank0]   -> No improvement, patience: 1/15
+[rank0] Epoch 87/200: Test loss equal--->normal, LR=1.5e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5133, RMSE=2.1867
+[rank0] Epoch 88/200: Test loss equal--->normal, LR=1.6e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5133, RMSE=2.1866
+[rank0] Epoch 89/200: Test loss equal--->normal, LR=1.8e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5129, RMSE=2.1861
+[rank0] Epoch 90/200: Test loss equal--->normal, LR=2.0e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5126, RMSE=2.1858
+[rank0] Epoch 91/200: Test loss equal--->normal, LR=2.1e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5126, RMSE=2.1857
+[rank0] Epoch 92/200: Test loss equal--->normal, LR=2.3e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5117, RMSE=2.1850
+[rank0] Epoch 93/200: Test loss equal--->normal, LR=2.5e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5117, RMSE=2.1847
+[rank0] Epoch 94/200: Test loss equal--->normal, LR=2.7e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5105, RMSE=2.1840
+[rank0] Epoch 95/200: Test loss equal--->normal, LR=2.9e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5104, RMSE=2.1837
+[rank0] Epoch 96/200: Test loss equal--->normal, LR=3.1e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5102, RMSE=2.1834
+[rank0] Epoch 97/200: Test loss equal--->normal, LR=3.3e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5101, RMSE=2.1830
+[rank0] Epoch 98/200: Test loss equal--->normal, LR=3.5e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5085, RMSE=2.1818
+[rank0] Epoch 99/200: Test loss equal--->normal, LR=3.7e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5076, RMSE=2.1809
+[rank0] Epoch 100/200: Test loss equal--->normal, LR=3.9e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5077, RMSE=2.1806
+[rank0] Epoch 101/200: Test loss equal--->normal, LR=4.2e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5059, RMSE=2.1789
+[rank0] Epoch 102/200: Test loss equal--->normal, LR=4.4e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5050, RMSE=2.1782
+[rank0] Epoch 103/200: Test loss equal--->normal, LR=4.6e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5045, RMSE=2.1775
+[rank0] Epoch 104/200: Test loss equal--->normal, LR=4.8e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5042, RMSE=2.1768
+[rank0] Epoch 105/200: Test loss equal--->normal, LR=5.1e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5033, RMSE=2.1759
+[rank0] Epoch 106/200: Test loss equal--->normal, LR=5.3e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5016, RMSE=2.1745
+[rank0] Epoch 107/200: Test loss equal--->normal, LR=5.5e-05
+[rank0]   -> No improvement, patience: 1/15
+[rank0] Epoch 108/200: Test loss equal--->normal, LR=5.7e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5011, RMSE=2.1738
+[rank0] Epoch 109/200: Test loss equal--->normal, LR=5.9e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.5005, RMSE=2.1731
+[rank0] Epoch 110/200: Test loss equal--->normal, LR=6.2e-05
+[rank0]   -> No improvement, patience: 1/15
+[rank0] Epoch 111/200: Test loss equal--->normal, LR=6.4e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.4992, RMSE=2.1714
+[rank0] Epoch 112/200: Test loss equal--->normal, LR=6.6e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.4977, RMSE=2.1708
+[rank0] Epoch 113/200: Test loss equal--->normal, LR=6.8e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.4980, RMSE=2.1703
+[rank0] Epoch 114/200: Test loss equal--->normal, LR=7.0e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.4978, RMSE=2.1702
+[rank0] Epoch 115/200: Test loss equal--->normal, LR=7.2e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.4956, RMSE=2.1682
+[rank0] Epoch 116/200: Test loss equal--->normal, LR=7.4e-05
+[rank0]   -> No improvement, patience: 1/15
+[rank0] Epoch 117/200: Test loss equal--->normal, LR=7.6e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.4934, RMSE=2.1666
+[rank0] Epoch 118/200: Test loss equal--->normal, LR=7.8e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.4927, RMSE=2.1655
+[rank0] Epoch 119/200: Test loss equal--->normal, LR=8.0e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.4927, RMSE=2.1651
+[rank0] Epoch 120/200: Test loss equal--->normal, LR=8.1e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.4910, RMSE=2.1638
+[rank0] Epoch 121/200: Test loss equal--->normal, LR=8.3e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.4889, RMSE=2.1620
+[rank0] Epoch 122/200: Test loss equal--->normal, LR=8.5e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.4886, RMSE=2.1611
+[rank0] Epoch 123/200: Test loss equal--->normal, LR=8.6e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.4878, RMSE=2.1604
+[rank0] Epoch 124/200: Test loss equal--->normal, LR=8.8e-05
+[rank0]   -> No improvement, patience: 1/15
+[rank0] Epoch 125/200: Test loss equal--->normal, LR=8.9e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.4869, RMSE=2.1597
+[rank0] Epoch 126/200: Test loss equal--->normal, LR=9.1e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.4872, RMSE=2.1593
+[rank0] Epoch 127/200: Test loss equal--->normal, LR=9.2e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.4845, RMSE=2.1574
+[rank0] Epoch 128/200: Test loss equal--->normal, LR=9.3e-05
+[rank0]   -> No improvement, patience: 1/15
+[rank0] Epoch 129/200: Test loss equal--->normal, LR=9.4e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.4841, RMSE=2.1564
+[rank0] Epoch 130/200: Test loss equal--->normal, LR=9.5e-05
+[rank0]   -> No improvement, patience: 1/15
+[rank0] Epoch 131/200: Test loss equal--->normal, LR=9.6e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.4816, RMSE=2.1549
+[rank0] Epoch 132/200: Test loss equal--->normal, LR=9.7e-05
+[rank0]   -> No improvement, patience: 1/15
+[rank0] Epoch 133/200: Test loss equal--->normal, LR=9.8e-05
+[rank0]   -> No improvement, patience: 2/15
+[rank0] Epoch 134/200: Test loss equal--->normal, LR=9.8e-05
+[rank0]   -> No improvement, patience: 3/15
+[rank0] Epoch 135/200: Test loss equal--->normal, LR=9.9e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.4809, RMSE=2.1545
+[rank0] Epoch 136/200: Test loss equal--->normal, LR=9.9e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.4794, RMSE=2.1528
+[rank0] Epoch 137/200: Test loss equal--->normal, LR=1.0e-04
+[rank0]   -> No improvement, patience: 1/15
+[rank0] Epoch 138/200: Test loss equal--->normal, LR=1.0e-04
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.4776, RMSE=2.1506
+[rank0] Epoch 139/200: Test loss equal--->normal, LR=1.0e-04
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.4777, RMSE=2.1500
+[rank0] Epoch 140/200: Test loss equal--->normal, LR=1.0e-04
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.4775, RMSE=2.1503
+[rank0] Epoch 141/200: Test loss equal--->normal, LR=1.0e-04
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.4766, RMSE=2.1499
+[rank0] Epoch 142/200: Test loss equal--->normal, LR=1.0e-04
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.4760, RMSE=2.1495
+[rank0] Epoch 143/200: Test loss equal--->normal, LR=1.0e-04
+[rank0]   -> No improvement, patience: 1/15
+[rank0] Epoch 144/200: Test loss equal--->normal, LR=9.9e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.4736, RMSE=2.1475
+[rank0] Epoch 145/200: Test loss equal--->normal, LR=9.9e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.4730, RMSE=2.1468
+[rank0] Epoch 146/200: Test loss equal--->normal, LR=9.8e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.4726, RMSE=2.1461
+[rank0] Epoch 147/200: Test loss equal--->normal, LR=9.8e-05
+[rank0]   -> No improvement, patience: 1/15
+[rank0] Epoch 148/200: Test loss equal--->normal, LR=9.7e-05
+[rank0]   -> No improvement, patience: 2/15
+[rank0] Epoch 149/200: Test loss equal--->normal, LR=9.6e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.4725, RMSE=2.1453
+[rank0] Epoch 150/200: Test loss equal--->normal, LR=9.5e-05
+[rank0]   -> No improvement, patience: 1/15
+[rank0] Epoch 151/200: Test loss equal--->normal, LR=9.4e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.4728, RMSE=2.1447
+[rank0] Epoch 152/200: Test loss equal--->normal, LR=9.3e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.4721, RMSE=2.1443
+[rank0] Epoch 153/200: Test loss equal--->normal, LR=9.2e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.4713, RMSE=2.1439
+[rank0] Epoch 154/200: Test loss equal--->normal, LR=9.1e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.4706, RMSE=2.1442
+[rank0] Epoch 155/200: Test loss equal--->normal, LR=8.9e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.4704, RMSE=2.1438
+[rank0] Epoch 156/200: Test loss equal--->normal, LR=8.8e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.4707, RMSE=2.1435
+[rank0] Epoch 157/200: Test loss equal--->normal, LR=8.6e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.4698, RMSE=2.1430
+[rank0] Epoch 158/200: Test loss equal--->normal, LR=8.5e-05
+[rank0]   -> No improvement, patience: 1/15
+[rank0] Epoch 159/200: Test loss equal--->normal, LR=8.3e-05
+[rank0]   -> No improvement, patience: 2/15
+[rank0] Epoch 160/200: Test loss equal--->normal, LR=8.1e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.4693, RMSE=2.1417
+[rank0] Epoch 161/200: Test loss equal--->normal, LR=8.0e-05
+[rank0]   -> No improvement, patience: 1/15
+[rank0] Epoch 162/200: Test loss equal--->normal, LR=7.8e-05
+[rank0]   -> No improvement, patience: 2/15
+[rank0] Epoch 163/200: Test loss equal--->normal, LR=7.6e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.4689, RMSE=2.1417
+[rank0] Epoch 164/200: Test loss equal--->normal, LR=7.4e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.4688, RMSE=2.1414
+[rank0] Epoch 165/200: Test loss equal--->normal, LR=7.2e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.4689, RMSE=2.1406
+[rank0] Epoch 166/200: Test loss equal--->normal, LR=7.0e-05
+[rank0]   -> No improvement, patience: 1/15
+[rank0] Epoch 167/200: Test loss equal--->normal, LR=6.8e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.4676, RMSE=2.1398
+[rank0] Epoch 168/200: Test loss equal--->normal, LR=6.6e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.4672, RMSE=2.1396
+[rank0] Epoch 169/200: Test loss equal--->normal, LR=6.4e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.4664, RMSE=2.1388
+[rank0] Epoch 170/200: Test loss equal--->normal, LR=6.2e-05
+[rank0]   -> No improvement, patience: 1/15
+[rank0] Epoch 171/200: Test loss equal--->normal, LR=5.9e-05
+[rank0]   -> No improvement, patience: 2/15
+[rank0] Epoch 172/200: Test loss equal--->normal, LR=5.7e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.4662, RMSE=2.1388
+[rank0] Epoch 173/200: Test loss equal--->normal, LR=5.5e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.4662, RMSE=2.1385
+[rank0] Epoch 174/200: Test loss equal--->normal, LR=5.3e-05
+[rank0]   -> No improvement, patience: 1/15
+[rank0] Epoch 175/200: Test loss equal--->normal, LR=5.1e-05
+[rank0]   -> No improvement, patience: 2/15
+[rank0] Epoch 176/200: Test loss equal--->normal, LR=4.8e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.4655, RMSE=2.1382
+[rank0] Epoch 177/200: Test loss equal--->normal, LR=4.6e-05
+[rank0]   -> No improvement, patience: 1/15
+[rank0] Epoch 178/200: Test loss equal--->normal, LR=4.4e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.4655, RMSE=2.1377
+[rank0] Epoch 179/200: Test loss equal--->normal, LR=4.2e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.4643, RMSE=2.1370
+[rank0] Epoch 180/200: Test loss equal--->normal, LR=3.9e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.4640, RMSE=2.1369
+[rank0] Epoch 181/200: Test loss equal--->normal, LR=3.7e-05
+[rank0]   -> No improvement, patience: 1/15
+[rank0] Epoch 182/200: Test loss equal--->normal, LR=3.5e-05
+[rank0]   -> No improvement, patience: 2/15
+[rank0] Epoch 183/200: Test loss equal--->normal, LR=3.3e-05
+[rank0]   -> No improvement, patience: 3/15
+[rank0] Epoch 184/200: Test loss equal--->normal, LR=3.1e-05
+[rank0]   -> No improvement, patience: 4/15
+[rank0] Epoch 185/200: Test loss equal--->normal, LR=2.9e-05
+[rank0]   -> No improvement, patience: 5/15
+[rank0] Epoch 186/200: Test loss equal--->normal, LR=2.7e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.4639, RMSE=2.1369
+[rank0] Epoch 187/200: Test loss equal--->normal, LR=2.5e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.4632, RMSE=2.1364
+[rank0] Epoch 188/200: Test loss equal--->normal, LR=2.3e-05
+[rank0]   -> No improvement, patience: 1/15
+[rank0] Epoch 189/200: Test loss equal--->normal, LR=2.1e-05
+  Saved checkpoint: /home/amax/HDD1/gl_user/GL/paper3/checkpoints/FlowMixer_best.pth
+[rank0]   -> New best! MAE=1.4630, RMSE=2.1360
+[rank0] Epoch 190/200: Test loss equal--->normal, LR=2.0e-05
+[rank0]   -> No improvement, patience: 1/15
+[rank0] Epoch 191/200: Test loss equal--->normal, LR=1.8e-05
+[rank0]   -> No improvement, patience: 2/15
+[rank0] Epoch 192/200: Test loss equal--->normal, LR=1.6e-05
+[rank0]   -> No improvement, patience: 3/15
+[rank0] Epoch 193/200: Test loss equal--->normal, LR=1.5e-05
+[rank0]   -> No improvement, patience: 4/15
+[rank0] Epoch 194/200: Test loss equal--->normal, LR=1.3e-05
+[rank0]   -> No improvement, patience: 5/15
+[rank0] Epoch 195/200: Test loss equal--->normal, LR=1.2e-05
+[rank0]   -> No improvement, patience: 6/15
+[rank0] Epoch 196/200: Test loss equal--->normal, LR=1.0e-05
+[rank0]   -> No improvement, patience: 7/15
+[rank0] Epoch 197/200: Test loss equal--->normal, LR=9.2e-06
+[rank0]   -> No improvement, patience: 8/15
+[rank0] Epoch 198/200: Test loss equal--->normal, LR=8.0e-06
+[rank0]   -> No improvement, patience: 9/15
+[rank0] Epoch 199/200: Test loss equal--->normal, LR=6.9e-06
+[rank0]   -> No improvement, patience: 10/15
+[rank0] Epoch 200/200: Test loss equal--->normal, LR=5.9e-06
+[rank0]   -> No improvement, patience: 11/15
+
+Training completed! Best MAE=1.4630, RMSE=2.1360
