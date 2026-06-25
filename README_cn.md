@@ -2,7 +2,9 @@
 
 [English](README.md) | 中文
 
-基于多站点风电场数据的风速预测项目，支持多种 SOTA 时序预测模型，包括自研 GraphTimeLLM 系列模型。
+基于多站点风电场数据的风速预测项目，支持多种 SOTA 时序预测模型，包括自研 GraphTimeLLM 系列模型。本项目使用真实公开的 [SDWPF 数据集](https://arxiv.org/abs/2208.04360)（KDD Cup 2022）。
+
+> **数据集引用**: Zhou, J., Lu, X., Xiao, Y., Su, J., Lyu, J., Ma, Y., & Dou, D. (2022). SDWPF: A Dataset for Spatial Dynamic Wind Power Forecasting Challenge at KDD Cup 2022. *arXiv preprint arXiv:2208.04360*.
 
 ## 项目特点
 

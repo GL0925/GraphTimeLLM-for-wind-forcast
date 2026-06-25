@@ -2,7 +2,9 @@
 
 English | [中文](README_cn.md)
 
-A wind speed prediction project based on multi-station wind farm data, supporting various SOTA time series prediction models, including the self-developed GraphTimeLLM series.
+A wind speed prediction project based on multi-station wind farm data, supporting various SOTA time series prediction models, including the self-developed GraphTimeLLM series. This project uses the real-world [SDWPF dataset](https://arxiv.org/abs/2208.04360) from KDD Cup 2022.
+
+> **Dataset Citation**: Zhou, J., Lu, X., Xiao, Y., Su, J., Lyu, J., Ma, Y., & Dou, D. (2022). SDWPF: A Dataset for Spatial Dynamic Wind Power Forecasting Challenge at KDD Cup 2022. *arXiv preprint arXiv:2208.04360*.
 
 ## Features
 

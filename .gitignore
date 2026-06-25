@@ -12,6 +12,7 @@
 command.txt
 git_guide.md
 实验结果.json
+消融记录.txt
 pretrained/gpt2
 checkpoints/*
 !checkpoints/GraphTimeLLMv3_best.pth
