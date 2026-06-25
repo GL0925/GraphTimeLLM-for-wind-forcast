@@ -8,35 +8,35 @@
 
 ## 项目特点
 
-- **多模型对比**：集成 13 种主流时序预测模型，覆盖线性、Transformer、LLM-based、CNN 等方向
-- **多站点联合建模**：自研 GraphTimeLLM 系列，支持空间图建模与站点间交互
-- **统一训练框架**：支持 DDP 分布式训练、AMP 混合精度、早停、学习率调度等
-- **完整实验管理**：自动保存 checkpoint、loss 曲线、实验结果记录
+- 🚀 **多模型对比**：集成 13 种主流时序预测模型，覆盖线性、Transformer、LLM-based、CNN 等方向
+- 🌐 **多站点联合建模**：自研 GraphTimeLLM 系列，支持空间图建模与站点间交互
+- ⚡ **统一训练框架**：支持 DDP 分布式训练、AMP 混合精度、早停、学习率调度等
+- 📊 **完整实验管理**：自动保存 checkpoint、loss 曲线、实验结果记录
 
 ## 快速开始
 
-### 1. 环境准备
+### 1. 🛠️ 环境准备
 
 ```bash
 # 安装依赖
 pip install torch numpy pandas scikit-learn matplotlib tqdm
 ```
 
-### 2. 下载预训练模型
+### 2. 📦 下载预训练模型
 
 ```bash
 # 下载 GPT-2 预训练权重（用于 GPT4TS/TimeLLM/LLMTime 等 LLM-based 模型）
 python utils/download_llm.py
 ```
 
-### 3. 数据准备
+### 3. 📁 数据准备
 
 ```bash
 # 预处理原始 CSV 数据，生成 wind_data_clean.npz
 python utils/preprocess_csv_to_npz.py
 ```
 
-### 4. 训练模型
+### 4. 🏋️ 训练模型
 
 首先在 `config.py` 中设置要训练的模型：
 
@@ -54,7 +54,7 @@ bash run.sh
 bash run.sh --joint
 ```
 
-### 5. 推理与评估
+### 5. 🔍 推理与评估
 
 ```bash
 # 普通模型（DLinear、GPT4TS、TimeLLM 等）
@@ -69,7 +69,7 @@ python inference_joint.py --model GraphTimeLLMv3
 - `inference_plots/`：可视化图表
 - `实验结果.json`：实验记录
 
-## 模型清单
+## 🧩 模型清单
 
 | 简称 | 论文名 | 状态 | 来源 |
 | --- | --- | --- | --- |
@@ -87,7 +87,7 @@ python inference_joint.py --model GraphTimeLLMv3
 | GraphTimeLLMv2 | 自研：+ 空间注入 (Spatial Injection) | ✅ 已实现 | - |
 | GraphTimeLLMv3 | 自研：+ 空间融合 (Attn-Graph Fusion) | ✅ 已实现 | - |
 
-## 实验结果
+## 📈 实验结果
 
 ### 主要指标对比
 
@@ -107,7 +107,7 @@ python inference_joint.py --model GraphTimeLLMv3
 | GPT4TS | 2.1907 | 1.5524 | 82.2M | 冻结 LLM |
 | LLMTime | 2.2761 | 1.6440 | 83.4M | 数值序列化 |
 
-### 消融实验
+### 🔬 消融实验
 
 #### 特征选择消融（GraphTimeLLMv1）
 
@@ -141,7 +141,7 @@ python inference_joint.py --model GraphTimeLLMv3
 | Ndir | -0.0557 | 几乎无关 |
 | Wdir | -0.0183 | 几乎无关 |
 
-## 项目结构
+## 📂 项目结构
 
 ```
 windforcast/
@@ -176,7 +176,7 @@ windforcast/
 └── inference_plots/       # 推理可视化
 ```
 
-## 配置说明
+## ⚙️ 配置说明
 
 主要配置在 `config.py` 中：
 
@@ -196,7 +196,7 @@ FEATURE_NAMES = ['Wspd', 'Patv', 'Pab1']  # 风速、有功功率、桨叶角
 ACTIVE_MODEL = "GraphTimeLLMv3"
 ```
 
-## 参考文献
+## 📚 参考文献
 
 - [DLinear](https://ojs.aaai.org/index.php/AAAI/article/view/26317) - AAAI 2023
 - [GPT4TS](https://proceedings.neurips.cc/paper_files/paper/2023/hash/86c17de05579cde52025f9984e6e2ebb-Abstract-Conference.html) - NeurIPS 2023

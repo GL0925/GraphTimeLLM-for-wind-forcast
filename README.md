@@ -8,35 +8,35 @@ A wind speed prediction project based on multi-station wind farm data, supportin
 
 ## Features
 
-- **Multi-Model Comparison**: Integrates 13 mainstream time series prediction models, covering linear, Transformer, LLM-based, and CNN approaches
-- **Multi-Station Joint Modeling**: Self-developed GraphTimeLLM series supporting spatial graph modeling and inter-station interaction
-- **Unified Training Framework**: Supports DDP distributed training, AMP mixed precision, early stopping, learning rate scheduling, etc.
-- **Complete Experiment Management**: Auto-saves checkpoints, loss curves, and experiment records
+- 🚀 **Multi-Model Comparison**: Integrates 13 mainstream time series prediction models, covering linear, Transformer, LLM-based, and CNN approaches
+- 🌐 **Multi-Station Joint Modeling**: Self-developed GraphTimeLLM series supporting spatial graph modeling and inter-station interaction
+- ⚡ **Unified Training Framework**: Supports DDP distributed training, AMP mixed precision, early stopping, learning rate scheduling, etc.
+- 📊 **Complete Experiment Management**: Auto-saves checkpoints, loss curves, and experiment records
 
 ## Quick Start
 
-### 1. Environment Setup
+### 1. 🛠️ Environment Setup
 
 ```bash
 # Install dependencies
 pip install torch numpy pandas scikit-learn matplotlib tqdm
 ```
 
-### 2. Download Pretrained Models
+### 2. 📦 Download Pretrained Models
 
 ```bash
 # Download GPT-2 pretrained weights (for GPT4TS/TimeLLM/LLMTime and other LLM-based models)
 python utils/download_llm.py
 ```
 
-### 3. Data Preparation
+### 3. 📁 Data Preparation
 
 ```bash
 # Preprocess raw CSV data to generate wind_data_clean.npz
 python utils/preprocess_csv_to_npz.py
 ```
 
-### 4. Training
+### 4. 🏋️ Training
 
 First, set the model to train in `config.py`:
 
@@ -54,7 +54,7 @@ bash run.sh
 bash run.sh --joint
 ```
 
-### 5. Inference & Evaluation
+### 5. 🔍 Inference & Evaluation
 
 ```bash
 # For standard models (DLinear, GPT4TS, TimeLLM, etc.)
@@ -69,7 +69,7 @@ Results are saved to:
 - `inference_plots/`: Visualization charts
 - `实验结果.json`: Experiment records
 
-## Model Zoo
+## 🧩 Model Zoo
 
 | Name | Paper | Status | Venue |
 | --- | --- | --- | --- |
@@ -87,7 +87,7 @@ Results are saved to:
 | GraphTimeLLMv2 | Self-developed: + Spatial Injection | ✅ Implemented | - |
 | GraphTimeLLMv3 | Self-developed: + Attn-Graph Fusion | ✅ Implemented | - |
 
-## Experimental Results
+## 📈 Experimental Results
 
 ### Main Metrics Comparison
 
@@ -107,7 +107,7 @@ Results are saved to:
 | GPT4TS | 2.1907 | 1.5524 | 82.2M | Frozen LLM |
 | LLMTime | 2.2761 | 1.6440 | 83.4M | Numerical serialization |
 
-### Ablation Studies
+### 🔬 Ablation Studies
 
 #### Feature Selection Ablation (GraphTimeLLMv1)
 
@@ -141,7 +141,7 @@ Results are saved to:
 | Ndir | -0.0557 | Negligible |
 | Wdir | -0.0183 | Negligible |
 
-## Project Structure
+## 📂 Project Structure
 
 ```
 windforcast/
@@ -176,7 +176,7 @@ windforcast/
 └── inference_plots/       # Inference visualizations
 ```
 
-## Configuration
+## ⚙️ Configuration
 
 Main configuration is in `config.py`:
 
@@ -196,7 +196,7 @@ FEATURE_NAMES = ['Wspd', 'Patv', 'Pab1']  # Wind speed, active power, blade pitc
 ACTIVE_MODEL = "GraphTimeLLMv3"
 ```
 
-## References
+## 📚 References
 
 - [DLinear](https://ojs.aaai.org/index.php/AAAI/article/view/26317) - AAAI 2023
 - [GPT4TS](https://proceedings.neurips.cc/paper_files/paper/2023/hash/86c17de05579cde52025f9984e6e2ebb-Abstract-Conference.html) - NeurIPS 2023
